@@ -1,0 +1,2 @@
+# The engine intentionally uses only the Python standard library (3.10+).
+# No third-party runtime dependencies are required for the CLI, the HTTP API or the tests.
